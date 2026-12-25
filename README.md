@@ -1,6 +1,5 @@
 # FolderSync
-Permet de synchroniser un dossier source vers un dossier destination
-À partir de la version 0.42, nécessite "menu_standard.py"
+Permet de synchroniser un dossier source vers un dossier destination. À partir de la version 0.42, nécessite "menu_standard.py".
 
 Sous Debian, les 3 paquets suivants doivent être présents :  
   - python3-tk  
