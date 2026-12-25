@@ -10,4 +10,4 @@ Sous Windows (sauf avec version portable), installer :
   - python
 
 ## 🤖 Crédits et Remerciements
-Ce projet a été conçu et développé en collaboration avec un assistant IA pour la structuration du code Python/Tkinter et l'optimisation de la gestion des commandes `rsync` `coreutils`.
+Ce projet a été conçu et développé en collaboration avec un assistant IA pour la structuration du code Python/Tkinter et l'optimisation de la gestion des commandes `rsync`, `coreutils` et 'robocopy'.
